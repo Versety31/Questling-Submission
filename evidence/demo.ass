@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1630
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,24,&H00FFFFFF,&H00FFFFFF,&H00302740,&H00302740,-1,0,0,0,100,100,0,0,1,0,0,8,25,25,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,Default,,0,0,0,,Questling - Check-in 3 | Pascal Mukomene
+Dialogue: 0,0:00:01.20,0:00:30.88,Default,,0,0,0,,D01 Create course and tags
+Dialogue: 0,0:00:30.88,0:00:38.99,Default,,0,0,0,,D02 Reject blank title
+Dialogue: 0,0:00:38.99,0:00:49.96,Default,,0,0,0,,D03 Reject impossible date
+Dialogue: 0,0:00:49.96,0:00:59.79,Default,,0,0,0,,D04 Save assignment with two tags
+Dialogue: 0,0:00:59.79,0:01:06.42,Default,,0,0,0,,D05 Complete and reopen
+Dialogue: 0,0:01:06.42,0:01:28.80,Default,,0,0,0,,D06 Filter by tag and status
+Dialogue: 0,0:01:28.80,0:01:45.21,Default,,0,0,0,,D07 Edit assignment
+Dialogue: 0,0:01:45.21,0:01:56.09,Default,,0,0,0,,D08 Prevent deleting a referenced course
+Dialogue: 0,0:01:56.09,0:02:04.83,Default,,0,0,0,,D09 Delete tag without deleting assignment
+Dialogue: 0,0:02:04.83,0:02:10.19,Default,,0,0,0,,D01-D09 PASS
+Dialogue: 0,0:02:10.19,0:02:12.94,Default,,0,0,0,,D10 Fresh process verifies persistence
+Dialogue: 0,0:02:12.94,0:02:25.87,Default,,0,0,0,,D11 Delete assignment then course; retain reusable tag
+Dialogue: 0,0:02:25.87,0:02:28.41,Default,,0,0,0,,D10-D11 PASS

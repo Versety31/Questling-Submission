@@ -1,0 +1,16 @@
+--------- beginning of main
+--------- beginning of system
+--------- beginning of kernel
+         1796440013.263  4716  4765 I QuestlingDemo: D01 Create course and tags
+         1796440042.945  4716  4765 I QuestlingDemo: D02 Reject blank title
+         1796440051.054  4716  4765 I QuestlingDemo: D03 Reject impossible date
+         1796440062.017  4716  4765 I QuestlingDemo: D04 Save assignment with two tags
+         1796440071.848  4716  4765 I QuestlingDemo: D05 Complete and reopen
+         1796440078.485  4716  4765 I QuestlingDemo: D06 Filter by tag and status
+         1796440100.858  4716  4765 I QuestlingDemo: D07 Edit assignment
+         1796440117.274  4716  4765 I QuestlingDemo: D08 Prevent deleting a referenced course
+         1796440128.156  4716  4765 I QuestlingDemo: D09 Delete tag without deleting assignment
+         1796440136.895  4716  4765 I QuestlingDemo: D01-D09 PASS
+         1796440142.255 10808 10830 I QuestlingDemo: D10 Fresh process verifies persistence
+         1796440145.005 10808 10830 I QuestlingDemo: D11 Delete assignment then course; retain reusable tag
+         1796440157.928 10808 10830 I QuestlingDemo: D10-D11 PASS

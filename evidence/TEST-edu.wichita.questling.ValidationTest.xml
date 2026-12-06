@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="edu.wichita.questling.ValidationTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-05T03:33:41" hostname="CHRISTFULL" time="0.003">
+  <properties/>
+  <testcase name="rejectsImpossibleDates" classname="edu.wichita.questling.ValidationTest" time="0.001"/>
+  <testcase name="rejectsBlankName" classname="edu.wichita.questling.ValidationTest" time="0.0"/>
+  <testcase name="requiresCourse" classname="edu.wichita.questling.ValidationTest" time="0.001"/>
+  <testcase name="trimsNames" classname="edu.wichita.questling.ValidationTest" time="0.0"/>
+  <testcase name="acceptsLeapDay" classname="edu.wichita.questling.ValidationTest" time="0.0"/>
+  <testcase name="enforcesLengths" classname="edu.wichita.questling.ValidationTest" time="0.0"/>
+  <testcase name="rejectsNonIsoDates" classname="edu.wichita.questling.ValidationTest" time="0.001"/>
+  <testcase name="rejectsUnknownPriority" classname="edu.wichita.questling.ValidationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

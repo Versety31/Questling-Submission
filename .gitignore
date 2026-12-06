@@ -1,0 +1,13 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+captures/
+__pycache__/
+*.pyc
+*.jks
+*.keystore
+.env
+.env.*
+evidence/Questling_Demo_Raw.mp4

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="edu.wichita.questling.DatabaseTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-05T03:33:34" hostname="CHRISTFULL" time="7.483">
+  <properties/>
+  <testcase name="duplicateLinksAreRejected" classname="edu.wichita.questling.DatabaseTest" time="7.041"/>
+  <testcase name="deletingAssignmentPreservesCourseAndTags" classname="edu.wichita.questling.DatabaseTest" time="0.036"/>
+  <testcase name="reproducesJoinFanOutRoadblock" classname="edu.wichita.questling.DatabaseTest" time="0.028"/>
+  <testcase name="savesAndEditsAssignmentAndTags" classname="edu.wichita.questling.DatabaseTest" time="0.023"/>
+  <testcase name="triggersGuardWritesBypassingRepository" classname="edu.wichita.questling.DatabaseTest" time="0.024"/>
+  <testcase name="deletingTagCascadesOnlyLinks" classname="edu.wichita.questling.DatabaseTest" time="0.026"/>
+  <testcase name="literalSearchDoesNotInterpretSqlOrWildcards" classname="edu.wichita.questling.DatabaseTest" time="0.023"/>
+  <testcase name="duplicateTagNamesAreRejected" classname="edu.wichita.questling.DatabaseTest" time="0.025"/>
+  <testcase name="tagsDoNotDuplicateQuestsOrStars" classname="edu.wichita.questling.DatabaseTest" time="0.021"/>
+  <testcase name="fileDatabaseSurvivesCloseAndReopen" classname="edu.wichita.questling.DatabaseTest" time="0.075"/>
+  <testcase name="filtersExactSevenDayBoundaryAndOverdue" classname="edu.wichita.questling.DatabaseTest" time="0.025"/>
+  <testcase name="failedTagWriteRollsBackEntireEdit" classname="edu.wichita.questling.DatabaseTest" time="0.021"/>
+  <testcase name="supportsUntaggedAssignments" classname="edu.wichita.questling.DatabaseTest" time="0.022"/>
+  <testcase name="courseDeletionRestrictedInRepositoryAndSql" classname="edu.wichita.questling.DatabaseTest" time="0.024"/>
+  <testcase name="diagnosesRoomIntegrityBoundary" classname="edu.wichita.questling.DatabaseTest" time="0.028"/>
+  <testcase name="foreignKeyRejectsUnknownCourse" classname="edu.wichita.questling.DatabaseTest" time="0.038"/>
+  <system-out><![CDATA[ROADBLOCK: joined COUNT(*)=2, Assignment COUNT(*)=1
+ROOM TABLE SQL: CREATE TABLE `Course` (`course_id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `course_name` TEXT NOT NULL, `instructor` TEXT, `color` TEXT NOT NULL)
+CONTROL: Room-only schema accepted a whitespace-only course name.
+INTEGRITY TRIGGER SQL: CREATE TRIGGER validate_Course_INSERT BEFORE INSERT ON Course WHEN length(trim(NEW.course_name))=0 BEGIN SELECT RAISE(ABORT, 'Course name is required'); END
+DIRECT SQL REJECTED: Course name is required (code 1811 SQLITE_CONSTRAINT_TRIGGER)
+FIX VERIFIED: raw invalid insert rejected; existing course count unchanged at 1.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

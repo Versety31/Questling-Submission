@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690">
+<rect width="1100" height="690" fill="#f8f5ef"/>
+<style>text{font-family:Arial,sans-serif;fill:#302740}.title{font-size:28px;font-weight:bold}.head{font-size:20px;font-weight:bold;fill:white}.field{font-family:Consolas,monospace;font-size:16px}.note{font-size:15px;fill:#71697b}.line{fill:none;stroke:#7252b9;stroke-width:3}</style>
+<text x="40" y="48" class="title">Questling · Entity Relationship Diagram</text>
+<text x="40" y="76" class="note">Pascal Mukomene · Check-in 3</text>
+<rect x="40" y="130" width="280" height="215" rx="12" fill="white"/>
+<path d="M52 130 H308 Q320 130 320 142 V178 H40 V142 Q40 130 52 130" fill="#7252b9"/>
+<text x="58" y="161" class="head">Course</text>
+<text x="58" y="210" class="field">PK course_id</text><text x="58" y="244" class="field">course_name</text><text x="58" y="278" class="field">instructor</text><text x="58" y="312" class="field">color</text>
+<rect x="430" y="130" width="280" height="330" rx="12" fill="white"/>
+<path d="M442 130 H698 Q710 130 710 142 V178 H430 V142 Q430 130 442 130" fill="#7252b9"/>
+<text x="448" y="161" class="head">Assignment</text>
+<text x="448" y="210" class="field">PK assignment_id</text><text x="448" y="244" class="field">FK course_id</text><text x="448" y="278" class="field">title</text><text x="448" y="312" class="field">description</text><text x="448" y="346" class="field">due_date</text><text x="448" y="380" class="field">priority</text><text x="448" y="414" class="field">is_completed</text>
+<rect x="790" y="320" width="270" height="160" rx="12" fill="white"/>
+<path d="M802 320 H1048 Q1060 320 1060 332 V368 H790 V332 Q790 320 802 320" fill="#7252b9"/>
+<text x="808" y="351" class="head">AssignmentTag</text>
+<text x="808" y="403" class="field">PK,FK assignment_id</text><text x="808" y="442" class="field">PK,FK tag_id</text>
+<rect x="790" y="130" width="270" height="140" rx="12" fill="white"/>
+<path d="M802 130 H1048 Q1060 130 1060 142 V178 H790 V142 Q790 130 802 130" fill="#3d8574"/>
+<text x="808" y="161" class="head">Tag</text><text x="808" y="210" class="field">PK tag_id</text><text x="808" y="244" class="field">UK tag_name</text>
+<path d="M320 235 H430 M330 225 V245 M340 225 V245 M415 235 L430 222 M415 235 L430 248" class="line"/>
+<circle cx="402" cy="235" r="6" fill="#f8f5ef" stroke="#7252b9" stroke-width="2"/>
+<text x="353" y="215" class="note">1 : 0..*</text>
+<path d="M710 402 H790 M720 392 V412 M730 392 V412 M775 402 L790 389 M775 402 L790 415" class="line"/>
+<circle cx="762" cy="402" r="6" fill="#f8f5ef" stroke="#7252b9" stroke-width="2"/>
+<text x="719" y="376" class="note">1 : 0..*</text>
+<path d="M930 270 V320 M920 278 H940 M920 285 H940 M930 305 L917 320 M930 305 L943 320" class="line"/>
+<circle cx="930" cy="297" r="5" fill="#f8f5ef" stroke="#7252b9" stroke-width="2"/>
+<text x="953" y="302" class="note">1 : 0..*</text>
+<text x="40" y="535" class="title" style="font-size:18px">Relationship rules</text>
+<text x="40" y="568" class="note">A course may have zero or many assignments; every assignment belongs to exactly one course.</text>
+<text x="40" y="598" class="note">AssignmentTag resolves the many-to-many relationship. Its two IDs form one composite primary key.</text>
+<text x="40" y="628" class="note">Course deletion is RESTRICTED while referenced. Assignment or tag deletion CASCADES to links only.</text>
+<text x="40" y="658" class="note">PK = primary key · FK = foreign key · UK = unique key · 0..* = zero or many</text>
+</svg>
