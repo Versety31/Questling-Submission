@@ -122,8 +122,6 @@ Additional automated cases cover the exact seven-day boundary, overdue classific
 
 ## 5. Overcoming an ORM abstraction roadblock
 
-### The roadblock:
-
 Room generated the `Course` table from my entity class, and I expected its NOT NULL constraint to stop empty course names. It does not. NOT NULL only rejects a missing value. A name made only of spaces is still a value, so SQLite accepts it. The Java entity gave no hint of this; the gap was only visible in the SQL that Room actually created.
 
 ### How I got below the abstraction
