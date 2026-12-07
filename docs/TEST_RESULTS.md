@@ -22,7 +22,7 @@ Build and lint run on December 2, 2026 (America/Chicago). All unit tests were re
 
 ## Recording
 
-`evidence/Questling_Demo.mp4` shows actual emulator interaction driven by the automated UI walkthrough, with gradual character-by-character text entry for readability. Captions are derived from logged test-step timestamps. It is silent; no synthetic voice or simulated app screens were used. The raw recording is retained locally as `Questling_Demo_Raw.mp4` but omitted from the submission ZIP to avoid duplication.
+`evidence/Questling_Video_Demo.mp4` shows actual emulator interaction driven by the automated UI walkthrough, with gradual character-by-character text entry for readability. Captions are derived from logged test-step timestamps. It is silent; no synthetic voice or simulated app screens were used. The raw recording is retained locally as `Questling_Demo_Raw.mp4` but omitted from the submission ZIP to avoid duplication.
 
 The host explicitly force-stopped the app between the two test stages. Log entries show separate process IDs for D01-D09 and D10-D11. The persisted edited title and remaining Writing tag are asserted after restart.
 
