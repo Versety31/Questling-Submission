@@ -20,7 +20,7 @@ Each entry corresponds to the numbered conversation below.
 | 08 — Demonstration | Defined D01–D11 and prepared a recording plan. | Feedback on whether the demonstration showed the expected outcomes. | Personally ran and recorded the app, including a force-stop and restart. |
 | 09 — Submission | Drafted the technical report and AI disclosure. | A completeness check against supplied requirements. | Submitted student-written explanations, the ERD, video, test evidence, and full AI interaction records. |
 
-## B. Chat history
+## B. Summary of AI CONVERSATION
 
 ### 01 — Establishing a manageable scope
 
@@ -173,13 +173,13 @@ Each entry corresponds to the numbered conversation below.
 
 **Student**
 
-> > I ran the automated UI test on the emulator and recorded it. It shows the validation messages and saved results, force-stops and relaunches the app, and confirms that the edited assignment remained. I used the same case IDs in the video and written test table.
+> I ran the automated UI test on the emulator and recorded it. It shows the validation messages and saved results, force-stops and relaunches the app, and confirms that the edited assignment remained. I used the same case IDs in the video and written test table.
 
 ### 09 — Preparing the final submission and disclosure
 
 **Student**
 
-> I drafted the report myself. It includes the architecture, ERD, validation rules, D01–D11, and the SQL investigations I performed. I also collected this conversation. Based on the requirements I supplied, what should I check before submitting?
+> I drafted the report. It includes the architecture, ERD, validation rules, D01–D11, and the SQL investigations I performed. I also collected this conversation. Based on the requirements I supplied, what should I check before submitting?
 
 **AI**
 
